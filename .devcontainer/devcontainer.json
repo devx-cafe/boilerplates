@@ -1,0 +1,15 @@
+{
+  "features": {
+    "ghcr.io/devcontainers-extra/features/npm-packages:1": {
+      "packages": ["cspell", "@cspell/dict-da-dk"]
+    }
+  },
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "streetsidesoftware.code-spell-checker",
+        "streetsidesoftware.code-spell-checker-danish"
+      ]
+    }
+  }
+}

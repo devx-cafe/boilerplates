@@ -1,0 +1,6 @@
+{
+    "editor.codeActionsOnSave": {
+        "source.fixAll.cspell": "explicit"
+    },
+    "files.autoSave": "afterDelay",
+}
