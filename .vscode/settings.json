@@ -1,0 +1,7 @@
+{
+    "editor.codeActionsOnSave": {
+        "source.fixAll.markdownlint": "always"
+    },
+    "files.autoSave": "afterDelay",
+    "markdownlint.configFile": ".markdownlint-cli2.jsonc"
+}
